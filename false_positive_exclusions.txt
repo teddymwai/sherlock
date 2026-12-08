@@ -1,10 +1,9 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -42,3 +41,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
