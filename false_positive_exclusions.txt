@@ -7,11 +7,11 @@ Blogger
 Championat
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
 Linktree
@@ -28,12 +28,10 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Strava
 Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
